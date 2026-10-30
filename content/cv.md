@@ -1,38 +1,125 @@
 +++
 title = 'CV'
-date = 2024-05-10T23:54:05+02:00
+date = 2026-10-30T00:00:00+01:00
 draft = false
 +++
 
-## Summary
-Dynamic and innovative iOS Developer with over 4 years of experience in designing and building user-centric mobile applications. Expertise in Swift, Python, and JavaScript, with a solid foundation in UI/UX design principles. Adept at leading development teams and projects, as demonstrated by successful app launches and significant improvements in app performance metrics. Committed to leveraging the latest technologies to deliver exceptional user experiences.
+**Tigran Arsenyan**
+
+Prague, Czechia | [tigran.arsenyan.2016@gmail.com](mailto:tigran.arsenyan.2016@gmail.com) | +420 607 434 550
+
+[Website](/) | [GitHub](https://github.com/jantiks) | [LinkedIn](https://www.linkedin.com/in/tigran-arsenyan-754bb71b6/)
+
+## Research Interests
+
+Combinatorics, graph theory, and combinatorial geometry
+
+## Education
+
+### Charles University
+**Dates:** Sept 2025 – Sept 2027 (expected)
+
+Master's in Mathematics, Mathematical Structures
+
+**Current grade average:** 1.19 (1 = highest grade; 3 = lowest passing grade).
+
+### Charles University
+**Dates:** Sept 2022 – Sept 2025
+
+Bachelor's in Computer Science, General Computer Science
+
+**Bachelor's thesis:** *Kempe Chains and Rooted Minors*.
+
+## Research Experience
+
+### Shape-Wilf equivalence for colourful patterns
+
+Charles University | Supervisor: Vít Jelínek
+
+**Dates:** May 2025 – Aug 2026
+
+Supported by two SFG research grants from the Faculty of Mathematics and Physics.
+Research conducted under the supervision of Vít Jelínek:
+
+- Generalized shape-Wilf equivalence to colored patterns and obtained a complete classification for $r$-colored singleton patterns of length at most three, for any $r \geq 1$.
+- Proved that all $r$-colorings of the increasing pattern $(1,\ldots,n)$ are shape-Wilf equivalent for arbitrary $r,n\geq 1$.
+- Obtained complete classification of two-element sets of $r$-colored patterns of length two, where $r \geq 1$ under $r$-colored shape-Wilf equivalence.
+- Constructed bijections exchanging northeast and northwest rook statistics on stack polyominoes, which resulted in equidistribution results used in the classification.
+- Established general tools for colored shape-Wilf equivalence using direct sums and unions of pattern sets with disjoint color sets.
+
+**Project repository:** [GitLab](https://gitlab.mff.cuni.cz/arsenyat/colorful-wilf-equivalence-enumeration.git/)
+
+**Research reports:** [Research report (Nov 2025)](https://gitlab.mff.cuni.cz/arsenyat/colorful-wilf-equivalence-enumeration/-/raw/master/report_1.pdf?ref_type=heads&inline=true) | [Research report (Aug 2026)](https://gitlab.mff.cuni.cz/arsenyat/colorful-wilf-equivalence-enumeration/-/raw/master/report_2.pdf?ref_type=heads&inline=true)
+
+## Awards and Funding
+
+### PMTFS scholarship, Charles University
+**Dates:** Oct 2025 – Sep 2027
+
+Full tuition scholarship; based on academic performance, awarded to two students annually across the university’s mathematics programmes.
+
+### Two Student Faculty Research Grants, Charles University
+**Dates:** July 2025 – Aug 2026
+
+Faculty of Mathematics and Physics; CZK 16,000 in total.
+
+### Academic excellence scholarship
+
+CZK 11,000 in total for the 2025–2026 academic year.
+
+## Selected Mathematical Coursework
+
+**Master's coursework:**
+
+- **Completed:** Topological Methods in Combinatorics; Algebraic Topology I; Combinatorial Group Theory; Group Representations I; Permutation Groups; Algebraic Geometry; Universal Algebra I; Model Theory; Mathematical Logic.
+- **In progress:** Combinatorics and Graph Theory III; Probabilistic Techniques; Linear Algebra Applications in Combinatorics; Homological Algebra and Category of Modules.
+
+**Bachelor's coursework:**
+
+Combinatorics and Graph Theory I–II; Introduction to Combinatorial Geometry; Analytical Combinatorics; Linear Programming and Combinatorial Optimization; Approximation and Randomized Algorithms; Discrete and Continuous Optimization.
+
+## Professional Experience
+
+### Research Engineer, Second Foundation
+**Dates:** July 2026 – Present
+
+Part-time | Prague, Czechia
+
+- Developed energy-market trading applications and alerts; improved internal Python libraries and their gRPC client.
+
+### Data Scientist, MSD
+**Dates:** Aug 2025 – July 2026
+
+Part-time | Prague, Czechia
+
+- Developed and fine-tuned computer vision models; evaluated results through statistical analysis and technical reports.
+
+### Junior Full Stack Developer, Blasik Studios
+**Dates:** Aug 2024 – Aug 2025
+
+Part-time | Remote, Canada
+
+- Developed iOS and server-side features for Workdone using SwiftUI, Firebase, JavaScript, and Node.js.
+
+### iOS Developer, Wellness Coach
+**Dates:** June 2022 – July 2024
+
+Remote, USA
+
+Full-time: June 2022 – July 2023; part-time: July 2023 – July 2024
+
+- Contributed to the Wellness Coach coaching and meditations app, including full app rewrite, and making server-driven front-end mobile app.
+
+## Selected Technical Project
+
+### Graph data structure in C++
+
+[Source code](https://github.com/jantiks/Graphs-cpp)
+
+Implemented directed and undirected graph storage with node and edge insertion and deletion, serialization, and import functionality.
 
 ## Technical Skills
-- **Languages:** Swift (4 years), Python (1 year), JavaScript (1 year), C++
-- **Development Software:** Xcode (4 years), Git (4 years)
-- **Technologies:** RESTful services (4 years), UIKit (4 years), SwiftUI (2 years), HealthKit, StoreKit, AVFoundation, AVKit, FastAPI, NodeJS
-- **Platforms:** Mac OS (10+ years), UNIX/Linux (5 years)
-- **Cloud Services:** Firebase (Cloud Functions, Firestore Database, Realtime Database, Crashlytics)
 
-## Work Experience
+**Programming:** C++, Python, Swift, C#, SQL, JavaScript.
 
-### Sr. iOS Developer, Workdone.so
-**Dates:** June 2023 - Present
-- Led the development of multiple iOS applications, ensuring high-quality and user-friendly designs.
-- Collaborated closely with cross-functional teams to align development efforts with business objectives.
-- Implemented Subscriptions service using StoreKit 2.
-- Resolved complex technical issues, improving system performance and user satisfaction.
-
-### Middle iOS Developer, Wellnesscoach.live
-**Dates:** 2021 - June 2023
-- Sole iOS software engineer at Wellnesscoach.live, playing a key role in developing the company's mobile app, increasing crash-free users from 84% to 98%, with 100K monthly users.
-- Implemented the full redesign of the app.
-- Integrated HealthKit and Fitbit RESTful APIs to gather user health data for better understanding.
-- Fixed bugs and crashes related to REST APIs, AVPlayer, Zoom SDK for video calls, and various UI issues.
-
-### Junior iOS Developer, Fifth LLC
-**Dates:** 2020 - 2021
-- Implemented video live streaming functionality using the Apple HLS protocol.
-- Integrated the Realm Database for efficient offline storage and request capabilities.
-- Collaborated closely with backend and QA teams to ensure seamless integration.
-- Developed a teamwork-oriented approach, cooperating effectively across different teams for high-quality app delivery.
+**Scientific computing and machine learning:** PyTorch, fastai, pandas, NumPy, Matplotlib.

@@ -5,7 +5,7 @@ theme = ["PaperMod"]
 
 [params]
   author = "Tigran Arsenyan"
-  description = "A Blog of CS student and iOS dev"
+  description = "A blog by a quant developer and a master's student in mathematics."
   dateFormat = "02 Jan 2006"
   showAuthor = true
   showWordCount = true
@@ -24,7 +24,7 @@ theme = ["PaperMod"]
   [params.homeInfoParams]
     avatar = 'HAVATAR_EMAIL'                 # gravatar email or image url
     Title = 'Tigran'
-    Content = "Personal blog. I am an iOS developer and a bachelor's student studying theoretical computer science at Charles University."
+    Content = "Personal blog. I am a quant developer and a master's student studying mathematics at Charles University."
 
 
 [markup]
