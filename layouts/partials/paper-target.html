@@ -1,0 +1,5 @@
+{{- $target := .Params.arxiv_url -}}
+{{- if not $target -}}
+    {{- $target = (.Resources.Get "draft.pdf").RelPermalink -}}
+{{- end -}}
+{{- return $target -}}
