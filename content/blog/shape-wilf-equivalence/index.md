@@ -8,7 +8,7 @@ draft = false
 showWordCount = false
 
 # Leave empty to open the draft PDF. Set to the arXiv abstract URL to open arXiv.
-arxiv_url = ""
+arxiv_url = "https://arxiv.org/abs/2611.41438"
 +++
 
 {{< paper-link >}}
